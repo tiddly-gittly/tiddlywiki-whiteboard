@@ -1,6 +1,7 @@
 {
   "extends": "@modern-js/tsconfig/base.json",
   "compilerOptions": {
+    "paths": { "src/*": ["./src/*"] },
     "declaration": false,
     "jsx": "react-jsx",
     "module": "NodeNext",
